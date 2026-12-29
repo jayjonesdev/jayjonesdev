@@ -9,7 +9,7 @@ I've worked as a software developer in multiple industries including government,
 *   🌍  I'm based in Chicago
 *   ✉️  You can contact me at [jayjonesdevelopment@gmail.com](mailto:jayjonesdevelopment@gmail.com)
 *   🚀  I'm currently working on [ProVinyl](http://provinyl.io), [Dialed](https://www.dialinyour.coffee) & [Sophun](https://app.sophun.network)
-*   🧠  I'm learning Next.JS
+*   🧠  I'm learning how to build furniture 
 *   🤝  I'm open to collaborating on any project that solves an interesting problem
 *   ⚡  I am named after Superman's dad
 
